@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local drafts & legacy files
+legacy/
+
+# Spark & Windows Hadoop runtime artifacts
+.hadoop/
+spark-warehouse/
+derby.log
+metastore_db/
+*.crc
+_SUCCESS
+
+# Generated Parquet data (keep CSV audit & PNG charts for README)
+output/*
+!output/null_profile_all_columns.csv
+!output/viz/
+!output/viz/*.png
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# MS Office temp & draft docs
+~$*
+*.docx
